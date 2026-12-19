@@ -9,6 +9,7 @@ import celeste from './timelines/celeste'
 import sabrblade from './timelines/sabrblade'
 import foundingSplit from './timelines/founding-split'
 import imprisoningSplit from './timelines/imprisoning-split'
+import masamune from './timelines/masamune'
 // import debug from './timelines/debug'
 // import newTimeline from './timelines/new'
 
@@ -20,6 +21,7 @@ export enum Timelines {
   Geekery = 'geekery',
   ImprisoningSplit = 'imprisoning-split',
   Lorulean = 'lorulean',
+  Masamune = 'masamune',
   Official = 'official',
   Sabrblade = 'sabrblade',
   Triforce = 'triforce'
@@ -55,6 +57,7 @@ export const timelineData: Record<Timelines, { metadata: Metadata; flowchart: Ed
   [Timelines.Geekery]: geekery,
   [Timelines.ImprisoningSplit]: imprisoningSplit,
   [Timelines.Lorulean]: lorulean,
+  [Timelines.Masamune]: masamune,
   [Timelines.Official]: official,
   [Timelines.Sabrblade]: sabrblade,
   [Timelines.Triforce]: triforce
